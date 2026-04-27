@@ -1,0 +1,71 @@
+Here is the complete, step-by-step guide written properly, from the web downloads to the final command.
+I here ran though CMD in windows
+
+=============================
+Step 1: Web Downloads (The Big Files)
+
+You need to download these two things from your browser first:
+-> Ollama (The AI Engine):
+
+Go to ollama.com.
+Download and install the Windows version.
+Once installed, you will see a Llama icon near your computer's clock.
+
+-> Vosk Model (The Ears):
+
+Go to the Vosk Models page.
+Download vosk-model-small-en-us-0.15.zip (it's about 40MB and very fast).
+Crucial: Extract that zip file. Rename the folder inside to just "model" and put it inside your voice-text-voice folder.
+
+=============================
+Step 2: Terminal Commands (The Setup)
+
+Once the web downloads are done, open your Command Prompt (CMD) and run these:
+
+Install the Python Libraries:
+pip install vosk edge-tts pygame ollama sounddevice numpy
+
+Download the AI Brain into Ollama:
+ollama run llama3.2:1b
+(Wait for it to reach 100%. Once you see a >>> prompt, the brain is ready. You can type /bye to exit the chat and keep the service running.)
+
+=============================
+Step 3: Project Structure Check
+
+Before you run the code, your folder should look exactly like this:
+C:\Users\abhisheky\Desktop\voice-text-voice\
+app.py (The Python code)
+
+model/ (The folder you downloaded from the Vosk website)
+am/
+graph/
+ivector/
+... (other files)
+
+=============================
+Step 4: Running the Assistant
+
+Now you are ready to go. Run this command in your project folder:
+python app.py
+
+=============================
+Summary of the System Architecture
+
+Vosk: Lives in that model folder. It processes your voice offline.
+
+Ollama: Runs as a background service on Windows. It processes the AI logic offline.
+
+Edge-TTS: Needs internet just for a second to get the high-quality voice.
+
+Pygame: Handles your speakers.
+
+
+=============================
+
+Note:
+ek baar ollama download and install ho gya
+Baar baar ollama run(ollama run llama3.2:1b) krne ki zrurt nhi
+jab bhi laptop ON kroge ollama background me run hota rhega.
+wo to isliye diya agar tumne download nhi kiya hai to
+ollama run usko download install or run kr dega.
+
